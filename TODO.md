@@ -1,0 +1,1 @@
+* Read the summary directly from the package.
