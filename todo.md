@@ -1,3 +1,1 @@
-* Read the summary directly from the package.
-* Read dependencies from the package.
-* Generalize the version control code.
+**see [issues](https://github.com/milkypostman/melpa/issues)**
