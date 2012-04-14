@@ -1,1 +1,0 @@
-**see [issues](https://github.com/milkypostman/melpa/issues)**
