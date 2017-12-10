@@ -18,7 +18,7 @@ $ git commit -am 'removed all recipes'
 
 # create your custom recipes and build the package-archive
 $ $EDITOR recipes/myorg-git-workflow
-$ ./melpa build
+$ make
 ```
 
 Once you have built your custom Melpa archive, you're ready to tell emacs to use it:
@@ -27,4 +27,18 @@ Once you have built your custom Melpa archive, you're ready to tell emacs to use
 (add-to-list 'package-archives (cons "MyOrg" (expand-file-path "/path-to/myorg-melpa/packages")) t)
 ```
 
+## HTML
 
+If you'd like to publish a website for your ELPA:
+
+```sh
+# bootstrap JSON data
+$ echo '[]' > html/download_counts.json
+$ echo '{}' > html/build-status.json
+
+# update site name and description
+$ $EDITOR html/index.html
+$ $EDITOR html/js/melpa.js
+```
+
+Then, point your webserver at the html/ directory.
