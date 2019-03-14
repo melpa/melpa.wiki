@@ -20,5 +20,14 @@ To pull a new snapshot of package-build run,
 make pull-package-build
 ```
 
+## Development of package-build
 
+To avoid having to merge changes made to package-build just so you can test them locally, tell MELPA to use the development version:
+
+```shell
+cd /path/to/melpa
+echo "LOAD_PATH = ~/path/to/separate/package-build" > .config.mk
+```
+
+Now you can edit package-build in its directory and test them in the MELPA package directory.
 
