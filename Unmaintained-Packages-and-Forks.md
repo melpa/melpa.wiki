@@ -8,7 +8,7 @@ With that said, it does happen that a package becomes "unmaintained". This means
 
 Presuming a package is *unmaintained*, based on the guidelines above, and you believe a fork is necessary and you want MELPA to point to your fork, the following **must** be done:
 
-**Reach out to the author through their *public email address*.**
+## Reach out to the author through their public email address.
 
 Contact through GitHub is not reliable. An email address can sometimes be found in the header of their packages or their GitHub profile. In your correspondence, determine what the state of the package is from the author's point of view and how you can help keep the package active. Some options to discuss,
 
