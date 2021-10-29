@@ -17,13 +17,13 @@ Contact through GitHub is not reliable. An email address can sometimes be found 
 - The author is happy to let you take it over.
 - The author is unresponsive.
 
-# Each option is outlined below.
+Each option is outlined below.
 
-**The author wants to maintain ownership of the package but is willing be more active in reviewing your changes.**
+### The author wants to maintain ownership of the package but is willing be more active in reviewing your changes.
 
 Problem solved.
 
-**The author doesn't want to maintain the package anymore but doesn't want to hand the package to just anyone and doesn't know you.**
+### The author doesn't want to maintain the package anymore but doesn't want to hand the package to just anyone and doesn't know you.
 
 Please don't take offense. Typically if an author writes a package they may have attachment to the package and not want to just throw it aside to just anyone. In this case there is some responsibility on the author to help facilitate additions of new contributes and potentially a new maintainer while still maintaining ownership.
 
@@ -31,15 +31,15 @@ In this case we recommend the original author start accepting and reviewing pull
 
 We might suggest an *organization* is created if the original author wants more flexibility in adding contributors.
 
-**The author is happy to let you take it over.**
+### The author is happy to let you take it over.
 
 In this case we suggest the original author transfer the repository to an organization and then add *you* as a maintainer of the package. It is fine for the original author to maintain ownership over the package, in our mind they are the most trusted source for that package since they are the original author, but let you have full commit access.
 
-**The author is unresponsive.**
+### The author is unresponsive.
 
 "Unresponsive" is a bit subjective, but from our perspective an adequate attempt to contact the author is a couple emails, one to two weeks apart, and no reply for a month. Yes it's a long time, but again we want to respect the original author's time and their original contribution to the package.
 
-# Other Things to Note
+## Other Things to Note
 
 * The new maintainer must have experience. E.g. maintains/contributes to an existing elisp package, has other visible community contributions, or can be vouched for by such a person.
 
