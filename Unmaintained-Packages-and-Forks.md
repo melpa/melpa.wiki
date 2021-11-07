@@ -45,6 +45,13 @@ In this case we suggest the original author transfer the repository to an organi
 
 * Decisions will lean in favor of the original maintainer.  "I'll be a better maintainer" might well be true but being the original maintainer carries more weight and, as noted above, is respectful to the author's original contributions.
 
+* The best way to earn creditability towards being able to maintain a package is to simply *open a series of PRs on the original repository that fix major issues one by one*. This has many benefits,
+
+    * It shows the severity of the current issues; maybe these issues aren't severe and a a new maintainer isn't warranted (yet)
+    * It demonstrates an actual plan for fixing the existing issues instead of just just putting a new maintainers name on it and doing some refactoring like splitting the package into 5 different files.
+    * It potentially addresses the issues outright.  I.e. it gives the original maintainer a chance to hit merge and say thanks, which is perhaps much less confrontational than messages that say "you're not doing anything, mind if I take over your project?"
+    * It's a public demonstration of one's ability to write and improve code, rather than introducing bugs and unnecessary code diffs.
+
 # Forking a Package
 
 Forking a package that replicates the same functionality is reasonable in some cases but it is *always better to improve the existing package*. Having multiple packages with the same functionality means more confusion for users (e.g., which package do I pick?) and fractured functionality (e.g., package A does X, package B does Y, and I can't run both A and B).
