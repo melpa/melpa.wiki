@@ -2,7 +2,7 @@
 
 MELPA is trying to make the Emacs community better by providing code reviews and maintaining some semblance of organization within the package community. The fact that someone created a package and posted it online means they, and whoever submitted the package, cared about that package at some point and may still feel ownership of that work. Thus MELPA does not just allow others to take ownership of a package without due diligence. Anything else would be disrespectful to the original author and ultimately bad for the community.
 
-With that said, it does happen that a package becomes "unmaintained". This means that the package has significant outstanding maintenance issues. A rock solid package with an inactive maintainer is a non-issue. Checkdoc warnings and deprecation warnings during a byte-compile are not a big deal.  Medium deals are things like namespace violations.  Big deals are things like incompatibility with current versions of package dependencies or modern Emacs version, or other compile-time/runtime _errors_
+With that said, it does happen that a package becomes "unmaintained". This means that the package has significant outstanding maintenance issues. A rock solid package with an inactive maintainer is a non-issue. Checkdoc warnings and deprecation warnings during a byte-compile are not a big deal.  Medium deals are things like namespace violations.  Big deals are things like incompatibility with current versions of package dependencies or modern Emacs version, or other compile-time/runtime _errors_.
 
 # How to Handle Packages that Need Attention
 
@@ -45,12 +45,12 @@ In this case we suggest the original author transfer the repository to an organi
 
 * Decisions will lean in favor of the original maintainer.  "I'll be a better maintainer" might well be true but being the original maintainer carries more weight and, as noted above, is respectful to the author's original contributions.
 
-* The best way to earn creditability towards being able to maintain a package is to simply *open a series of PRs on the original repository that fix major issues one by one*. This has many benefits,
+* The best way to earn credibility towards being able to maintain a package is to simply *open a series of PRs on the original repository that fix major issues one by one*. This has many benefits,
 
     * It shows the severity of the current issues; maybe these issues aren't severe and a a new maintainer isn't warranted (yet)
-    * It demonstrates an actual plan for fixing the existing issues instead of just just putting a new maintainers name on it and doing some refactoring like splitting the package into 5 different files.
+    * It demonstrates an actual plan for fixing the existing issues instead of just just putting a new maintainer's name on it.
     * It potentially addresses the issues outright.  I.e. it gives the original maintainer a chance to hit merge and say thanks, which is perhaps much less confrontational than messages that say "you're not doing anything, mind if I take over your project?"
-    * It's a public demonstration of one's ability to write and improve code, rather than introducing bugs and unnecessary code diffs.
+    * It's a public demonstration of one's ability to write and improve code
 
 # Forking a Package
 
