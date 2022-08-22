@@ -15,8 +15,8 @@ breaking changes.
 
 Also consider "watching" the `package-build.el`
 [repository](https://github.com/melpa/package-build) to stay ahead of breaking
-changes and making your voice heard.  It is fairly low-volumn.  Alternatively
-add yourself to the following code-block, so opt-in to being pinged when we are
+changes and making your voice heard.  It is fairly low-volumn.  Alternatively,
+add yourself to the following list, to opt in to being pinged when we are
 making breaking changes.
 
 ```
