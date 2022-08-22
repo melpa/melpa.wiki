@@ -1,0 +1,24 @@
+This is a list of packages and projects that use or depend on Melpa and/or
+`package-build.el` in some way.
+
+- [cask](https://github.com/cask/cask)
+- [elpaca](https://github.com/progfolio/elpaca)
+- [emacsmirror](https://github.com/emacsmirror) Relies on Melpa to learn about
+  new packages.  Mirrors nearly all packages also found on Melpa.  While it does
+  not use it directly, changes in `package-build` affect it greatly.
+- [straight](https://github.com/radian-software/straight.el)
+- [quelpa](https://github.com/quelpa/quelpa)
+
+Please add your own project to this list and add a short note about how it
+uses Melpa.  This allows us to get a sense of whether you will be affected by
+breaking changes.
+
+Also consider "watching" the `package-build.el`
+[repository](https://github.com/melpa/package-build) to stay ahead of breaking
+changes and making your voice heard.  It is fairly low-volumn.  Alternatively
+add yourself to the following code-block, so opt-in to being pinged when we are
+making breaking changes.
+
+```
+@tarsius
+```
