@@ -5,11 +5,11 @@ This is a list of packages and projects that use or depend on Melpa and/or
   package the current project using the same mechanism as MELPA.  cask is
   widely used as Elisp project management and the impact when
   it is affected is huge.
-- [elpaca](https://github.com/progfolio/elpaca)
+- [elpaca](https://github.com/progfolio/elpaca) Consumes MELPA recipes which are used to construct similar package recipes.
 - [emacsmirror](https://github.com/emacsmirror) Relies on Melpa to learn about
   new packages.  Mirrors nearly all packages also found on Melpa.  While it does
   not use it directly, changes in `package-build` affect it greatly.
-- [straight](https://github.com/radian-software/straight.el)
+- [straight](https://github.com/radian-software/straight.el) Consumes MELPA recipes which are used to construct similar package recipes.
 - [quelpa](https://github.com/quelpa/quelpa)
 
 Please add your own project to this list and add a short note about how it
