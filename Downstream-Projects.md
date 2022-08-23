@@ -25,9 +25,5 @@ add yourself to the following list, to opt in to being pinged when we are
 making breaking changes.
 
 ```
-@tarsius
-@progfolio
-@conao3
-@jcs090218
-@dickmao
+@progfolio @conao3 @jcs090218 @dickmao
 ```
