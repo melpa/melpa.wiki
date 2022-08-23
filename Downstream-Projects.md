@@ -1,7 +1,10 @@
 This is a list of packages and projects that use or depend on Melpa and/or
 `package-build.el` in some way.
 
-- [cask](https://github.com/cask/cask)
+- [cask](https://github.com/cask/cask) Relies on package-build to
+  package the current project using the same mechanism as MELPA.  cask is
+  widely used as Elisp project management and the impact when
+  it is affected is enormous.
 - [elpaca](https://github.com/progfolio/elpaca)
 - [emacsmirror](https://github.com/emacsmirror) Relies on Melpa to learn about
   new packages.  Mirrors nearly all packages also found on Melpa.  While it does
@@ -22,4 +25,7 @@ making breaking changes.
 ```
 @tarsius
 @progfolio
+@conao3
+@jcs090218
+@dickmao
 ```
