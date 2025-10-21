@@ -10,7 +10,7 @@ This is a list of packages and projects that use or depend on Melpa and/or
   new packages.  Mirrors nearly all packages also found on Melpa.  While it does
   not use it directly, changes in `package-build` affect it greatly.
 - [straight](https://github.com/radian-software/straight.el) Consumes MELPA recipes which are used to construct similar package recipes.
-- [quelpa](https://github.com/quelpa/quelpa)
+- [quelpa](https://github.com/quelpa/quelpa) Ventors an ancient version (`1.1`) of `package-build` and used modern day recipes from Melpa (which are not 100% compatible).
 - [nixpkgs](https://github.com/NixOS/nixpkgs) Relies on Melpa for package metadata and pre-built package archives. It also uses a pinned version of `package-build` to build Emacs Lisp packages from source.
 - [emacs-overlay](https://github.com/nix-community/emacs-overlay/) Periodically retrieves the latest set of package data from Melpa.
 - [Delpa](https://delpa.org) Historical snapshots of the Melpa repository.
