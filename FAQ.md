@@ -4,7 +4,7 @@
 ## Why am I not seeing the same errors and warnings as someone else?
 
 One possibility is that you're compiling your code in an instance of Emacs that
-has already loaded your code.  Enabling the `flycheck` extension can help you
+has already loaded your code and/or its dependencies.  Enabling the `flycheck` extension can help you
 root these out, or you can restart Emacs using `emacs -Q` and try compiling with
 an unmodified runtime.  Another possibility is you are using different versions
 of the software.  When we review packages at MELPA, we target the latest version
