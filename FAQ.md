@@ -1,7 +1,4 @@
-# Frequently Asked Questions for package maintainers
-
-
-## Why am I not seeing the same errors and warnings as someone else?
+# Why am I not seeing the same errors and warnings as someone else?
 
 One possibility is that you're compiling your code in an instance of Emacs that
 has already loaded your code and/or its dependencies.  Enabling the `flycheck` extension can help you
@@ -11,7 +8,7 @@ of the software.  When we review packages at MELPA, we target the latest version
 of `package-lint` and the latest stable version of Emacs.
 
 
-## Why should I use the same prefix for everything in my package?
+# Why should I use the same prefix for everything in my package?
 
 A simple and fair way to prevent namespace collisions across MELPA (and
 hopefully elsewhere) is to ask that the package, variable names, and function
@@ -24,7 +21,7 @@ If you find your variable names are getting *unmanageably* long, look into using
 or [visual shorthands](https://github.com/gggion/visual-shorthands.el).
 
 
-## How do I make package-lint check a package with multiple files?
+# How do I make package-lint check a package with multiple files?
 
 See the documentation for `package-lint-main-file`.  One way to make use of this
 variable is to add the following somewhere in each of your secondary files (just
@@ -37,7 +34,7 @@ make sure that it isn't inside your `;;; Commentary` block):
 ```
 
 
-## When/why should I write a mode?
+# When/why should I write a mode?
 
 In most cases, simply _loading_ a package should not cause any side effects such
 as configuring advice or performing network I/O.  (There are a few known
@@ -48,7 +45,7 @@ explicitly ask for these things to happen by providing entrypoints through
 modes](https://www.gnu.org/software/emacs/manual/html_node/elisp/Modes.html).
 
 
-## Should I really fix  _all_ the errors and warnings?
+# Should I really fix  _all_ the errors and warnings?
 
 It's true that some of the checkers will raise warnings over benign issues.  But
 when opening a request to add a package to MELPA, please try to fix as many as
@@ -63,7 +60,7 @@ negotiating "grey areas" tends to take more time (ours and yours) than simply
 fixing them.
 
 
-## How do I make a package containing multiple themes?
+# How do I make a package containing multiple themes?
 
 Choosing filenames in multi-theme packages can be tricky: typically you should
 have a "main" file that shares the same name as your package, and each theme
