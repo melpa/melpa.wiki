@@ -1,12 +1,14 @@
-# Why am I not seeing the same errors and warnings as someone else?
+# How do I get my package to byte-compile cleanly?
 
-One possibility is that you're compiling your code in an instance of Emacs that
-has already loaded your code and/or its dependencies.  Enabling the `flycheck` extension can help you
+The GNU Emacs Lisp Reference Manual contains a [comprehensive section on byte-compilation](https://www.gnu.org/software/emacs/manual/html_node/elisp/Byte-Compilation.html#Byte-Compilation).  When we review packages for MELPA, we target the latest stable version of Emacs.
+
+A common mistake is to compile code in an instance of Emacs that
+has already loaded some of that code and/or its dependencies.  Enabling e.g. the `flycheck` extension can help you
 root these out, or you can restart Emacs using `emacs -Q` and try compiling with
-an unmodified runtime.  Another possibility is you are using different versions
-of the software.  When we review packages at MELPA, we target the latest version
-of `package-lint` and the latest stable version of Emacs.
+an unmodified runtime.  Alternatively, an external tool might help you out:
 
+- [makem.sh](https://github.com/alphapapa/makem.sh): designed with to make testing and linting as simple as possible
+- [melpazoid](https://github.com/riscy/melpazoid): often used in MELPA review; testing and linting inside a container
 
 # Why should I use the same prefix for everything in my package?
 
